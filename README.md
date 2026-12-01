@@ -1,50 +1,76 @@
-# Welcome to your Expo app 👋
+# 🐾 S.O.S. Patas
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile e web para adoção responsável de animais, desenvolvido como trabalho final da disciplina de **Engenharia de Software**.
 
-## Get started
+---
 
-1. Install dependencies
+## 📋 Sobre o Projeto
 
-   ```bash
-   npm install
-   ```
+O **S.O.S. Patas** tem como objetivo conectar pessoas interessadas em adotar um animal de estimação a instituições responsáveis, permitindo o cadastro, a consulta e o acompanhamento de pets disponíveis para adoção.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Tecnologias Utilizadas
 
-In the output, you'll find options to open the app in a
+* **React Native** com **Expo**
+* **TypeScript**
+* **Firebase** (Authentication e Cloud Firestore)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## ⚙️ Pré-requisitos
 
-## Get a fresh project
+Antes de executar o projeto, certifique-se de ter as seguintes ferramentas instaladas em sua máquina:
 
-When you're ready, run:
+* [Node.js](https://nodejs.org/) (versão LTS recomendada)
+* **npm** (gerenciador de pacotes instalado junto com o Node.js)
+* [Git](https://git-scm.com/)
+* Aplicativo [Expo Go](https://expo.dev/go?sdkVersion=54&platform=android&device=true) instalado no smartphone (Android ou iOS) especificamente na versão 54.0.8
 
+---
+
+## 🚀 Manual de Execução
+
+Siga o passo a passo abaixo para baixar, configurar e rodar a aplicação localmente:
+
+### 1. Clonar o repositório
+Abra o terminal e execute o comando:
 ```bash
-npm run reset-project
+git clone [https://github.com/Iaralice/S.O.S.-Patas.git](https://github.com/Iaralice/S.O.S.-Patas.git)
+```
+### 2. Acessar o diretório do projeto
+Abra a pasta do projeto:
+```bash
+cd S.O.S.-Patas
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 3. Instalar as dependências
+```bash
+npm install
+```
 
-## Learn more
+### 4. Iniciar o servidor de desenvolvimento
+Execute o comando abaixo na raiz do projeto:
+~~~bash
+npx expo start
+~~~
 
-To learn more about developing your project with Expo, look at the following resources:
+### 5. Executar o aplicativo
+* **No celular:** abra o aplicativo **Expo Go** e leia o QR Code exibido no terminal (o celular e o computador devem estar conectados à mesma rede Wi-Fi).
+* **Web:** acesse o navegador em http://localhost , por padrão, usa-se a porta 8081. Caso esta porta esteja indisponível, verifique no terminal a porta que está sendo utilizada.
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## ✨ Funcionalidades Principais
 
-## Join the community
+* Cadastro e autenticação de usuários
+* Listagem e visualização de detalhes dos animais disponíveis para adoção
+* Cadastro de novos pets para adoção
+* Solicitação e acompanhamento de interesse em adoção
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 👥 Equipe
+
+* **Clarice Rodrigues** 
+* **Iaralice Lira** 
+* **Isabelly Ingrid** 
